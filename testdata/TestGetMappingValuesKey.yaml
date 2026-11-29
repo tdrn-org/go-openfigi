@@ -1,0 +1,78 @@
+---
+version: 2
+interactions:
+    - id: 0
+      request:
+        proto: HTTP/1.1
+        proto_major: 1
+        proto_minor: 1
+        content_length: 0
+        host: api.openfigi.com
+        headers:
+            X-Openfigi-Apikey:
+                - <masked>
+        url: https://api.openfigi.com/v3/mapping/values/currency
+        method: GET
+      response:
+        proto: HTTP/1.1
+        proto_major: 1
+        proto_minor: 1
+        transfer_encoding:
+            - chunked
+        content_length: -1
+        uncompressed: true
+        body: '{"values":["***","3T2","3T3","3T4","3T5","3T6","3T7","3T8","3T9","ADP","AED","AFN","ALL","AMD","ANG","AOA","ARS","ATS","AUD","AUd","AWG","AZM","AZN","BAM","BBD","BDT","BEF","BGN","BHD","BIF","BMD","BND","BOB","BRL","BRl","BSD","BTN","BWP","BWp","BYN","BYR","BZD","CAD","CAd","CDF","CER","CHF","CHf","CLF","CLP","CNH","CNT","CNY","COP","COU","CRC","CRS","CSD","CUP","CVE","CYP","CZK","DEM","DJF","DKK","DOP","DZD","ECS","EEK","EGD","EGP","ERN","ESP","ETB","EUA","EUR","EUr","EVL","FIM","FJD","FKP","FRF","GBP","GBp","GBX","GEL","GHC","GHS","GIP","GLD","GMD","GNF","GRD","GTQ","GYD","HAU","HKD","HNL","HRK","HTG","HUF","IDR","IEP","ILS","ILs","IMP","INR","IQD","IRR","ISK","ITL","JEP","JMD","JOD","JPY","KES","KGS","KHR","KMF","KPW","KRW","KWD","KWd","KYD","KZT","LAK","LBP","LKR","LRD","LSL","LTL","LUF","LVL","LYD","MAD","MDL","MGA","MGF","MKD","MMK","MNT","MOP","MRO","MRU","MTL","MTP","MULTI","MUR","MVR","MWK","MWk","MXN","MYR","MYr","MZM","MZN","NAD","NAd","NGN","NID","NIO","NLG","NOK","NPR","NZD","OMR","PAB","PEN","PGK","PHP","PKR","PLD","PLN","PLT","PLZ","PTE","PYG","QAR","ROL","RON","RSD","RUB","RWF","SAR","SBD","SCR","SDD","SDG","SDP","SDR","SEK","SGD","SGd","SHP","SIT","SKK","SLE","SLL","SLV","SOS","SPL","SRD","SRG","SSP","STD","STN","SVC","SYP","SZL","SZl","THB","THO","TJS","TMM","TMT","TND","TOP","TPE","TRL","TRY","TTD","TVD","TWD","TZS","UAH","UDI","UGX","US","USD","USd","UVR","UYI","UYP","UYU","UYW","UZS","VEB","VEE","VEF","VES","VND","VUV","WST","X0S","X1S","X2S","X3S","X4S","X5S","X6S","X7S","X8S","X9S","XAD","XAF","XAG","XAL","XAO","XAS","XAU","XAV","XBA","XBI","XBN","XBS","XBT","XBW","XCD","XCG","XCR","XCS","XCU","XDG","XDH","XDI","XDO","XDR","XDT","XEG","XEN","XEO","XER","XET","XEU","XFI","XFL","XFM","XFT","XGZ","XHB","XHP","XIC","XIN","XIO","XLC","XLI","XLM","XLU","XMA","XMK","XMN","XMR","XNI","XOF","XPB","XPD","XPF","XPT","XRA","XRH","XRI","XRP","XRU","XSA","XSN","XSO","XST","XSU","XSZ","XTH","XTK","XTR","XUC","XUN","XUT","XVC","XVV","XXT","XZC","XZI","YER","ZAR","ZAr","ZMK","ZMW","ZRN","ZWD","ZWd","ZWF","ZWG","ZWg","ZWL","ZWN","ZWR"]}'
+        headers:
+            Cache-Control:
+                - private, no-cache, no-store, must-revalidate
+            Content-Security-Policy:
+                - 'default-src ''self'';base-uri ''self'';font-src ''self'' https: data:;form-action ''self'';frame-ancestors ''self'';img-src ''self'' data:;object-src ''none'';script-src ''self'';script-src-attr ''none'';style-src ''self'' https: ''unsafe-inline'';upgrade-insecure-requests'
+            Content-Type:
+                - application/json; charset=utf-8
+            Cross-Origin-Opener-Policy:
+                - same-origin
+            Cross-Origin-Resource-Policy:
+                - same-origin
+            Date:
+                - Sun, 29 Nov 2026 16:54:23 GMT
+            Expires:
+                - "0"
+            Origin-Agent-Cluster:
+                - ?1
+            Pragma:
+                - no-cache
+            Ratelimit-Limit:
+                - "250"
+            Ratelimit-Policy:
+                - 250;w=60
+            Ratelimit-Remaining:
+                - "249"
+            Ratelimit-Reset:
+                - "60"
+            Referrer-Policy:
+                - no-referrer
+            Server:
+                - istio-envoy
+            Strict-Transport-Security:
+                - max-age=31536000; includeSubDomains
+            Vary:
+                - Origin, Accept-Encoding
+            X-Content-Type-Options:
+                - nosniff
+            X-Dns-Prefetch-Control:
+                - "off"
+            X-Download-Options:
+                - noopen
+            X-Envoy-Upstream-Service-Time:
+                - "74"
+            X-Frame-Options:
+                - SAMEORIGIN
+            X-Permitted-Cross-Domain-Policies:
+                - none
+            X-Request-Id:
+                - 51cc104b-4eba-42ff-9964-5c82a48f1f9a
+            X-Xss-Protection:
+                - "0"
+        status: 200 OK
+        code: 200
+        duration: 766.189708ms
