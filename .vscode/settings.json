@@ -1,7 +1,0 @@
-{
-    "sonarlint.connectedMode.project": {
-        "connectionId": "tdrn-org",
-        "projectKey": "tdrn-org_go-openfigi"
-    },
-    "go.testEnvFile": "${workspaceFolder}/.env"
-}
