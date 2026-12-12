@@ -25,7 +25,7 @@ func TestGetMappingValuesKey(t *testing.T) {
 	client := newClient(t)
 	response, err := client.GetMappingValuesKey(t.Context(), api.Currency)
 	require.NoError(t, err)
-	_ = response
+	require.Equal(t, http.StatusOK, response.StatusCode())
 }
 
 func newClient(t *testing.T) *openfigi.Client {

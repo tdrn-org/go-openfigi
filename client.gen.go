@@ -98,7 +98,7 @@ func newClient(apiURL *url.URL, options ...ClientOption) (*Client, error) {
 	return client, nil
 }
 
-// See [api.GetMappingValuesKeyWithResponse]
+// See [api.ClientWithResponsesInterface.GetMappingValuesKeyWithResponse]
 func (client *Client) GetMappingValuesKey(ctx context.Context, key api.GetMappingValuesKeyParamsKey, reqEditors ...api.RequestEditorFn) (*api.GetMappingValuesKeyResponse, error) {
 	retry := true
 	for {
@@ -114,11 +114,11 @@ func (client *Client) GetMappingValuesKey(ctx context.Context, key api.GetMappin
 		if err != nil {
 			return nil, err
 		}
-		return response, err
+		return response, nil
 	}
 }
 
-// See [api.PostFilterWithBodyWithResponse]
+// See [api.ClientWithResponsesInterface.PostFilterWithBodyWithResponse]
 func (client *Client) PostFilterWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...api.RequestEditorFn) (*api.PostFilterResponse, error) {
 	retry := true
 	for {
@@ -134,11 +134,11 @@ func (client *Client) PostFilterWithBody(ctx context.Context, contentType string
 		if err != nil {
 			return nil, err
 		}
-		return response, err
+		return response, nil
 	}
 }
 
-// See [api.PostFilterWithResponse]
+// See [api.ClientWithResponsesInterface.PostFilterWithResponse]
 func (client *Client) PostFilter(ctx context.Context, body api.PostFilterJSONRequestBody, reqEditors ...api.RequestEditorFn) (*api.PostFilterResponse, error) {
 	retry := true
 	for {
@@ -154,11 +154,11 @@ func (client *Client) PostFilter(ctx context.Context, body api.PostFilterJSONReq
 		if err != nil {
 			return nil, err
 		}
-		return response, err
+		return response, nil
 	}
 }
 
-// See [api.PostMappingWithBodyWithResponse]
+// See [api.ClientWithResponsesInterface.PostMappingWithBodyWithResponse]
 func (client *Client) PostMappingWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...api.RequestEditorFn) (*api.PostMappingResponse, error) {
 	retry := true
 	for {
@@ -174,11 +174,11 @@ func (client *Client) PostMappingWithBody(ctx context.Context, contentType strin
 		if err != nil {
 			return nil, err
 		}
-		return response, err
+		return response, nil
 	}
 }
 
-// See [api.PostMappingWithResponse]
+// See [api.ClientWithResponsesInterface.PostMappingWithResponse]
 func (client *Client) PostMapping(ctx context.Context, body api.PostMappingJSONRequestBody, reqEditors ...api.RequestEditorFn) (*api.PostMappingResponse, error) {
 	retry := true
 	for {
@@ -194,11 +194,11 @@ func (client *Client) PostMapping(ctx context.Context, body api.PostMappingJSONR
 		if err != nil {
 			return nil, err
 		}
-		return response, err
+		return response, nil
 	}
 }
 
-// See [api.PostSearchWithBodyWithResponse]
+// See [api.ClientWithResponsesInterface.PostSearchWithBodyWithResponse]
 func (client *Client) PostSearchWithBody(ctx context.Context, contentType string, body io.Reader, reqEditors ...api.RequestEditorFn) (*api.PostSearchResponse, error) {
 	retry := true
 	for {
@@ -214,11 +214,11 @@ func (client *Client) PostSearchWithBody(ctx context.Context, contentType string
 		if err != nil {
 			return nil, err
 		}
-		return response, err
+		return response, nil
 	}
 }
 
-// See [api.PostSearchWithResponse]
+// See [api.ClientWithResponsesInterface.PostSearchWithResponse]
 func (client *Client) PostSearch(ctx context.Context, body api.PostSearchJSONRequestBody, reqEditors ...api.RequestEditorFn) (*api.PostSearchResponse, error) {
 	retry := true
 	for {
@@ -234,7 +234,7 @@ func (client *Client) PostSearch(ctx context.Context, body api.PostSearchJSONReq
 		if err != nil {
 			return nil, err
 		}
-		return response, err
+		return response, nil
 	}
 }
 
